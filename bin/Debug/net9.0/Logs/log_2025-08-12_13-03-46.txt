@@ -1,0 +1,4 @@
+﻿[13:03:46] SYSTEM: Log dosyası oluşturuldu.
+[13:03:46] SYSTEM: Menü dosyası yüklendi: /Users/serhatkarpuz/RiderProjects/ChatBotProject/ChatBotProject/bin/Debug/net9.0/Data/menu.txt (uzunluk: 301)
+[13:03:46] USER: selam
+[13:03:48] ASSISTANT: Merhaba! Size nasıl yardımcı olabilirim? Rezervasyon işlemleri için gerekli bilgileri alacağım. İlk olarak, lütfen ad ve soyadınızı paylaşır mısınız?

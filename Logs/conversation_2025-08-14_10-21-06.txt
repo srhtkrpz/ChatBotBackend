@@ -1,0 +1,66 @@
+[10:21:06] SYSTEM: Konuşma log dosyası oluşturuldu. (root: /Users/serhatkarpuz/RiderProjects/ChatBotProject/ChatBotProject)
+[10:21:06] SYSTEM: Menü dosyası yüklendi: /Users/serhatkarpuz/RiderProjects/ChatBotProject/ChatBotProject/Data/menu.txt (uzunluk: 329)
+[10:21:06] SYSTEM: RAG: Tam menü system prompt'a eklendi (konuşma başlatıldı).
+[10:21:06] USER: selam
+[10:21:07] ASSISTANT: Merhaba! Size nasıl yardımcı olabilirim? Rezervasyon yapmak veya menü hakkında bilgi almak ister misiniz?
+[10:21:12] SYSTEM: Menü dosyası yüklendi: /Users/serhatkarpuz/RiderProjects/ChatBotProject/ChatBotProject/Data/menu.txt (uzunluk: 329)
+[10:21:12] USER: Menü bilgisi
+[10:21:12] SYSTEM: RAG eklendi: Tam menü tekrar hatırlatıldı.
+[10:21:14] ASSISTANT: İşte restoranımızın günlük menüsü:
+
+🥣 **Çorbalar:**
+- Mercimek Çorbası
+- Ezogelin Çorbası
+
+🥗 **Salatalar:**
+- Mevsim Salatası
+- Çoban Salata
+
+🍛 **Ana Yemekler:**
+- Izgara Tavuk Göğsü (Pilav ve Garnitür ile)
+- Kuzu Şiş
+- Sebzeli Fırın Makarna
+
+🍰 **Tatlılar:**
+- Sütlaç
+- Profiterol
+
+🥤 **İçecekler:**
+- Su
+- Ayran
+- Kola
+- Çay
+
+**Toplam fiyat:** 380 TL'dir.
+
+İsterseniz rezervasyona başlayabilirim. Önce ad-soyadınızı alayım.
+[10:21:23] SYSTEM: Menü dosyası yüklendi: /Users/serhatkarpuz/RiderProjects/ChatBotProject/ChatBotProject/Data/menu.txt (uzunluk: 329)
+[10:21:23] USER: Serhat Karpuz
+[10:21:25] ASSISTANT: E‑posta adresinizi alabilir miyim lütfen?
+[10:21:31] SYSTEM: Menü dosyası yüklendi: /Users/serhatkarpuz/RiderProjects/ChatBotProject/ChatBotProject/Data/menu.txt (uzunluk: 329)
+[10:21:31] USER: serhat41karpuz@gmail.com
+[10:21:32] SYSTEM: Snapshot: Mevcut dolu alanlar: Ad Soyad, Tarih. DOLU alanları tekrar isteme; sıradaki ilk EKSİK alanı iste ve ilgili aracı çağır.
+[10:21:33] ASSISTANT: Telefon numaranızı alabilir miyim lütfen?
+[10:21:36] SYSTEM: Menü dosyası yüklendi: /Users/serhatkarpuz/RiderProjects/ChatBotProject/ChatBotProject/Data/menu.txt (uzunluk: 329)
+[10:21:36] USER: 05333304325
+[10:21:36] SYSTEM: Snapshot: Mevcut dolu alanlar: Ad Soyad, E‑posta, Tarih. DOLU alanları tekrar isteme; sıradaki ilk EKSİK alanı iste ve ilgili aracı çağır.
+[10:21:39] ASSISTANT: Rezervasyon tarih ve saatini alabilir miyim? Örnek: 30 Temmuz 2025, 20:00 şeklinde yazabilirsiniz.
+[10:21:51] SYSTEM: Menü dosyası yüklendi: /Users/serhatkarpuz/RiderProjects/ChatBotProject/ChatBotProject/Data/menu.txt (uzunluk: 329)
+[10:21:51] USER: 20 ağustos 2025, 19:00
+[10:21:51] SYSTEM: Snapshot: Mevcut dolu alanlar: Ad Soyad, E‑posta, Telefon, Tarih. DOLU alanları tekrar isteme; sıradaki ilk EKSİK alanı iste ve ilgili aracı çağır.
+[10:21:53] ASSISTANT: Kişi sayısını alabilir miyim lütfen?
+[10:21:54] SYSTEM: Menü dosyası yüklendi: /Users/serhatkarpuz/RiderProjects/ChatBotProject/ChatBotProject/Data/menu.txt (uzunluk: 329)
+[10:21:54] USER: 3
+[10:21:54] SYSTEM: Snapshot: Mevcut dolu alanlar: Ad Soyad, E‑posta, Telefon, Tarih. DOLU alanları tekrar isteme; sıradaki ilk EKSİK alanı iste ve ilgili aracı çağır.
+[10:21:57] ASSISTANT: Rezervasyon bilgileri aşağıdaki gibidir:
+
+- **Ad Soyad:** Serhat Karpuz
+- **E‑posta:** serhat41karpuz@gmail.com
+- **Telefon:** 05333304325
+- **Tarih:** 20 Ağustos 2025, 19:00
+- **Kişi Sayısı:** 3
+
+Onaylıyor musunuz? (Evet/Hayır)
+[10:22:00] SYSTEM: Menü dosyası yüklendi: /Users/serhatkarpuz/RiderProjects/ChatBotProject/ChatBotProject/Data/menu.txt (uzunluk: 329)
+[10:22:00] USER: Evet
+[10:22:00] TOOL: RezervasyonKaydetPlugin.KaydetRezervasyonu()

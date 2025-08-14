@@ -1,0 +1,6 @@
+[10:22:00] SYSTEM: Konuşma log dosyası oluşturuldu. (root: /Users/serhatkarpuz/RiderProjects/ChatBotProject/ChatBotProject)
+[10:22:00] ASSISTANT: Rezervasyon başarıyla kaydedildi ve e‑posta ile onay gönderildi.
+[10:24:01] SYSTEM: Menü dosyası yüklendi: /Users/serhatkarpuz/RiderProjects/ChatBotProject/ChatBotProject/Data/menu.txt (uzunluk: 329)
+[10:24:01] SYSTEM: RAG: Tam menü system prompt'a eklendi (konuşma başlatıldı).
+[10:24:01] USER: teşekkürler
+[10:24:03] ASSISTANT: Rica ederim! Başka bir konuda yardımcı olabilir miyim? Eğer rezervasyon yapmak isterseniz, ad-soyadınızı alabilirim.
